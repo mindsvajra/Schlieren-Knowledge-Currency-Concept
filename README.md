@@ -20,7 +20,7 @@ This is not a product, not a token, not a dApp.
 It is a provocation wrapped in code.
 
 A thought experiment: in a world drowning in derivative images, could technical novelty in observing physical reality become a form of currency?  
-The answer here is "no" — but the question remains sharp.
+
 
 ### Run locally
 ```bash
