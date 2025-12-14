@@ -1,0 +1,27 @@
+#Python
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+#Streamlit
+.streamlit/
+streamlit_config.toml
+#IDEs
+.idea/
+.vscode/
+*.sublime-workspace
+#OS
+.DS_Store
+Thumbs.dbLogs and temp*.log
+tmp/
+temp/
+#Uploaded images (if you/I ever add saving)
+uploads/
+
